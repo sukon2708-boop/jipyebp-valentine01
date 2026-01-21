@@ -43,7 +43,7 @@ openLetter.addEventListener("click", () => {
     letterOpened = true;
     opening = false;
 
-    readBtn.textContent = "อ่านจดหมาย";
+    readBtn.textContent = "Read the letter";
   }, 600);
 });
 
